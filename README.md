@@ -1,2 +1,2 @@
-# goal-alert-app-D
+goal-alert-app-
 Live Football Goal Alerts
